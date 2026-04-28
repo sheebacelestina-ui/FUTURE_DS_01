@@ -55,7 +55,7 @@ Analyze e-commerce sales data to identify:
 
 ## 📷 Dashboard Preview
 
-![Dashboard](Dashboard.png)
+![Dashboard](Dashboard1.png)
 
 ---
 
@@ -73,8 +73,8 @@ Analyze e-commerce sales data to identify:
 * `analysis.py` → Data cleaning script
 * `data.csv` → Raw dataset
 * `cleaned_data.csv` → Processed dataset
-* `dashboard.pbix` → Power BI dashboard
-* `dashboard.png` → Dashboard screenshot
+* `Dashboard1.pbix` → Power BI dashboard
+* `Dashboard1.png` → Dashboard screenshot
 
 ---
 
